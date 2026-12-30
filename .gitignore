@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+.env
+*.db
+tickets/*.png
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.sqlite
+*.sqlite3
+instance/
+.pytest_cache/
